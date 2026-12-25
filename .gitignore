@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+*.p12
+*.pfx
+*.pem
+*.key
