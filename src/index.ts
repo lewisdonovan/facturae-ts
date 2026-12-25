@@ -62,6 +62,40 @@ export {
   type ValidationSeverity,
 } from './validation/invoice.js';
 
+export {
+  extractPem,
+  extractPkcs12,
+  generateSelfSignedTestPkcs12,
+  type ExtractedCertificateMaterial,
+  type GeneratedTestCertificate,
+  type SelfSignedCertOptions,
+} from './signing/pkcs12.js';
+
+export {
+  buildTimeStampRequest,
+  extractTimeStampToken,
+  requestTimestamp,
+  type TsaHashAlgorithm,
+  type TsaOptions,
+} from './signing/tsa.js';
+
+export {
+  FACTURAE_POLICY_V3_1,
+  XADES_NAMESPACE,
+  signFacturaeXml,
+  type FacturaePolicyOptions,
+  type FacturaeSignerRole,
+  type PemCredentials,
+  type Pkcs12Credentials,
+  type SignFacturaeOptions,
+  type SignerCredentials,
+} from './signing/xades.js';
+
+export {
+  verifyFacturaeSignature,
+  type SignatureVerificationResult,
+} from './signing/verify.js';
+
 export type {
   AdditionalDataInput,
   AdministrativeCentre,
