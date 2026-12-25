@@ -41,6 +41,27 @@ export {
 
 export { toFacturaeXml, type XmlSerializeOptions } from './xml.js';
 
+export {
+  isValidSpanishTaxId,
+  normalizeSpanishTaxId,
+  validateCif,
+  validateNie,
+  validateNif,
+  validateSpanishTaxId,
+  type SpanishTaxIdKind,
+  type TaxIdValidationResult,
+} from './validation/tax-id.js';
+
+export {
+  FacturaeValidationError,
+  assertValidFacturae,
+  validateFacturae,
+  type ValidateFacturaeOptions,
+  type ValidationIssue,
+  type ValidationResult,
+  type ValidationSeverity,
+} from './validation/invoice.js';
+
 export type {
   AdditionalDataInput,
   AdministrativeCentre,
