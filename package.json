@@ -74,8 +74,11 @@
   },
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",
+    "asn1js": "^4.1.0",
     "node-forge": "^1.4.5",
+    "pkijs": "^4.0.1",
     "xadesjs": "^3.1.0",
+    "xml-core": "^3.1.0",
     "xmldsigjs": "^3.1.0"
   },
   "devDependencies": {
